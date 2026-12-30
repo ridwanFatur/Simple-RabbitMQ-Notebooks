@@ -1,0 +1,5 @@
+jupyterlab
+pika
+python-dotenv
+requests
+pandas
